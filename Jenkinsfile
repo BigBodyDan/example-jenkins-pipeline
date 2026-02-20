@@ -15,25 +15,25 @@ pipeline {
 
         stage('Build') {
             steps {
-                sh 'mvn clean compile'
+                bat 'mvn clean compile'
             }
         }
 
         stage('Test') {
             steps {
-                sh 'mvn test'
+                bat 'mvn test'
             }
         }
 
         stage('Package') {
             steps {
-                sh 'mvn package'
+                bat 'mvn package'
             }
         }
 
         stage('Deploy Simulation') {
             steps {
-                sh 'echo "Application deployed to staging environment."'
+                bat 'echo "Application deployed to staging environment."'
             }
         }
     }
